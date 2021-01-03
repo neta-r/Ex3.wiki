@@ -15,8 +15,10 @@ The graph is implemented by 2 main sections:
  This part is the algorithms part of the graph including methods that allows you to:
 - Save a graph in a json format and load from json.
 - Find the shortest path using the dijkstra algorithm.
+
 ![Dijkstra_Animation](https://user-images.githubusercontent.com/69470263/103484618-de325200-4df8-11eb-8575-a480b49fdc57.gif)
 - Get information about the connected component in the graph using the tarjan algorithm.
+
 ![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/69470263/103484630-0326c500-4df9-11eb-85ee-db469ee312aa.gif)
 - Get an image of the graph.
 
