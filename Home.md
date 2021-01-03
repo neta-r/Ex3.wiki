@@ -22,10 +22,12 @@ The graph is implemented by 2 main sections:
 ![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/69470263/103484630-0326c500-4df9-11eb-85ee-db469ee312aa.gif)
 - Get an image of the graph.
 
-### Game related classes:
+This part is using by 2 main sections:
 * The [graph Algorithms](Graph's%20Algorithms) section in which the graph uses to perform the various tasks.
 * The [Tarjan](Trajan) section.
 * Juint tests.
 
 > להכניס תמונה של מבנה המחלקה
+
+## PART THREE
 
