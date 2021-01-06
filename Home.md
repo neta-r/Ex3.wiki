@@ -3,7 +3,7 @@ This projects has three parts:
 ## PART ONE
  This part is an illustration of an directed weighted graph.
 
-The graph is implemented by 2 main sections:
+The graph is implemented by 3 main sections:
 * The [vertex](Vertex) section which signifies a single node.
 * The [graph](Graph) section which implements and shows the graph Data structure which all nodes are based in.
 * Juint tests.
@@ -19,12 +19,13 @@ The graph is implemented by 2 main sections:
 ![Dijkstra_Animation](https://user-images.githubusercontent.com/69470263/103484618-de325200-4df8-11eb-8575-a480b49fdc57.gif)
 - Get information about the connected component in the graph using the tarjan algorithm.
 
-![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/69470263/103484630-0326c500-4df9-11eb-85ee-db469ee312aa.gif)
+![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/69470263/1003484630-0326c500-4df9-11eb-85ee-db469ee312aa.gif)
 - Get an image of the graph.
 
-This part is using by 2 main sections:
+This part is using by 4 main sections:
 * The [graph Algorithms](Graph's%20Algorithms) section in which the graph uses to perform the various tasks.
-* The [Tarjan](Trajan) section.
+* The [Special Algorithms](Special%20Algorithms) section.
+* The [Visual](section) responsible for painting the graph.
 * Juint tests.
 
 > להכניס תמונה של מבנה המחלקה
