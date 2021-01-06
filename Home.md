@@ -19,7 +19,7 @@ The graph is implemented by 3 main sections:
 ![Dijkstra_Animation](https://user-images.githubusercontent.com/69470263/103484618-de325200-4df8-11eb-8575-a480b49fdc57.gif)
 - Get information about the connected component in the graph using the tarjan algorithm.
 
-![Tarjan's_Algorithm_Animation](https://user-images.githubusercontent.com/69470263/1003484630-0326c500-4df9-11eb-85ee-db469ee312aa.gif)
+![Tarjan's_Algorithm_Animation (1)](https://user-images.githubusercontent.com/69470263/103768091-824f0f80-502a-11eb-8643-64008da028d4.gif)
 - Get an image of the graph.
 
 This part is using by 4 main sections:
