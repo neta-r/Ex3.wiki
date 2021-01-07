@@ -34,5 +34,5 @@ this class is the class that represents each pair of adjacent vertices.
 ## Functions:
 * A regular init function.
 * A getter to _dist_.
-* A override of the eq function according to the cor's dist.
-* A override of the cmp function according to the cor's dist.
+* A override of the eq function according to the cor's dist. Used to sort the priority queue.
+* A override of the cmp function according to the cor's dist. Used to sort the priority queue.
