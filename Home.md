@@ -31,4 +31,5 @@ This part is using by 4 main sections:
 > להכניס תמונה של מבנה המחלקה
 
 ## PART THREE
-
+To check out the score table click here or in the side menu bar:
+* [Score Table](Score%20Table)
