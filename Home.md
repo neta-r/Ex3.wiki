@@ -25,7 +25,7 @@ The graph is implemented by 3 main sections:
 This part is using by 4 main sections:
 * The [graph Algorithms](Graph's%20Algorithms) section in which the graph uses to perform the various tasks.
 * The [Special Algorithms](Special%20Algorithms) section.
-* The [Visual](section) responsible for painting the graph.
+* The [Visual](visual) responsible for painting the graph.
 * Juint tests.
 
 > להכניס תמונה של מבנה המחלקה
