@@ -6,6 +6,8 @@ this class represents the directed weighted graph in the repo
 * dictionary _nodes_ which represents all the nodes of the graph and their keys. The keys are the vertices' keys, and the values are the vertices itself.
 * Int _num_of_ed_ which represents the total number of edges in the graph being.
 * Int _mode_count_ which represents the number of changes made to the graph.
+* A dictionary _edge_in_ -The keys are the vertices' keys (that the edge is coming into), and the values are dictionaries which includes: keys that are the vertices' keys (that the edge is coming out of), and values that are the edges' weights.
+* A dictionary _edge_out_ -The keys are the vertices' keys (that the edge is coming out of), and the values are dictionaries which includes: keys that are the vertices' keys (that the edge is coming into), and values that are the edges' weights.
 
 ## Functions:
 * A regular init function.
@@ -21,4 +23,4 @@ this class represents the directed weighted graph in the repo
 * A function that is allowing to get the number of the edges in the graph.
 * A function that is allowing to get the number of changed that were made in the graph.
 * A function that is allowing to tell whether two graphs are equals.
-* A function that is allowing to encode the graph in order to save it in a json format.
+* A function that is allowing to get a representation of the graph.
