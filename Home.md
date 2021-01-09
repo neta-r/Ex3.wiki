@@ -33,3 +33,4 @@ This part is using by 4 main sections:
 ## PART THREE
 To check out the score table click here or in the side menu bar:
 * [Score Table](Score%20Table)
+* [Comparison To Networkx](Comparison%20To%20Networkx)
