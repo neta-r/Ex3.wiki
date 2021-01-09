@@ -40,3 +40,5 @@ The function is using the Tarjan's Algorithm in the [Special Algorithms](Special
 
 * A function that draws the graph.
 The function is creating a [Visual](visual) object an it is doing all the painting work.
+
+* A function that returns true if two AlgoGraphs are equals by all fields.
