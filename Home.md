@@ -35,6 +35,7 @@ Example for graph with random positions:
 
 ![image](https://user-images.githubusercontent.com/69470263/104124865-de33d400-535b-11eb-9fd8-80d64beda30c.png)
 
+![image](https://user-images.githubusercontent.com/69470263/104125137-84340e00-535d-11eb-99a9-1f5de188a15a.png)
 
 
 ## PART THREE
