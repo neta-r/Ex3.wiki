@@ -31,7 +31,7 @@ Example for graph with given positions:
 ![image](https://user-images.githubusercontent.com/69470263/104124863-da07b680-535b-11eb-9673-521f93429847.png)
 
 
-Example for graph with random positions:
+Examples to graphs with random positions:
 
 ![image](https://user-images.githubusercontent.com/69470263/104124865-de33d400-535b-11eb-9fd8-80d64beda30c.png)
 
