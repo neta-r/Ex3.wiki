@@ -8,8 +8,6 @@ The graph is implemented by 3 main sections:
 * The [graph](Graph) section which implements and shows the graph Data structure which all nodes are based in.
 * Juint tests.
 
-> להכניס תמונה של מבנה המחלקה
-
 
 ## PART TWO
  This part is the algorithms part of the graph including methods that allows you to:
@@ -28,10 +26,12 @@ This part is using by 4 main sections:
 * The [Visual](visual) responsible for painting the graph.
 * Juint tests.
 
-> להכניס תמונה של מבנה המחלקה
 
 ## PART THREE
 To check out comparison data click here or in the side menu bar:
 * [Score Table](Score%20Table)
 * [Comparison To Networkx](Comparison%20To%20Networkx)
 * [Comparison Graphs](Comparisons%20Graphs)
+
+
+![image](https://user-images.githubusercontent.com/69470263/104124521-015d8400-535a-11eb-9f81-2e4a3bce28e1.png)
